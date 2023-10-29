@@ -8,6 +8,7 @@
 
 
 ![978](https://github.com/seunghyeonkim9280/homework/assets/144196707/19d1cb05-eef9-44e0-b0e9-0aab31f377cd)
+
 총객체수는 16개이며 속성테이블은 이와 같다 글자가 깨져서 인코딩을 korean으로 수정하였다.
 
 2.영역에 대한 spreadsheet 가져오기(csv)
